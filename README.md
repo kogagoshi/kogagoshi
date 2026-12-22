@@ -1,4 +1,4 @@
-<img width="498" height="281" alt="goshiki-goshiki-tsutomu" src="https://github.com/user-attachments/assets/f67d0dc0-962a-4b57-90fb-df13b2175216" />
+<img width="398" height="181" alt="goshiki-goshiki-tsutomu" src="https://github.com/user-attachments/assets/f67d0dc0-962a-4b57-90fb-df13b2175216" />
 <img width="498" height="281" alt="GIF GOSHIKI" src="https://github.com/user-attachments/assets/7de55433-ba8b-47b0-981e-744aa532e77a" />
 <img width="498" height="281" alt="haikyuu-shirabu-kenjiro" src="https://github.com/user-attachments/assets/c390e962-ce6c-4903-96dd-634b70d062f6" />
 <img width="498" height="281" alt="semi-haikyuu" src="https://github.com/user-attachments/assets/5db249ce-3d57-4ffb-96af-abe537c995aa" />
